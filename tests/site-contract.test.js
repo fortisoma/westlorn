@@ -88,7 +88,7 @@ test("footer does not imply an unconfigured enquiry channel", () => {
 
 
 test("progressive reveal content remains visible without JavaScript or when motion is reduced", () => {
-  assert.match(html, /\\.reveal\\{opacity:1;transform:none/);
-  assert.match(html, /document\\.documentElement\\.classList\\.add\\("reveal-motion"\\)/);
+  assert.match(html, /\.reveal\{opacity:1;transform:none/);
+  assert.match(html, /document\.documentElement\.classList\.add\("reveal-motion"\)/);
   assert.match(html, /prefers-reduced-motion: reduce/);
 });
