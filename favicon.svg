@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="4" fill="#17231f"/>
-  <path d="M32 7 57 32 32 57 7 32Z" fill="none" stroke="#b49a67" stroke-width="1.5"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#f4f2eb">W</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#292332"/><path d="M5 21Q18 14 31 20T59 18M5 31Q18 24 31 30T59 28M5 42Q18 35 31 41T59 39M5 52Q18 45 31 51T59 49" fill="none" stroke="#f0ede5" stroke-width="2" opacity=".8"/><path d="M31 20V54" stroke="#aeb9a5" stroke-width="1.5" stroke-dasharray="2 3"/><circle cx="31" cy="30" r="4.5" fill="#c96546"/></svg>

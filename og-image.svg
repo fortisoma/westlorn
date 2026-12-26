@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#292332"/>
+<path d="M610 170 Q760 125 900 160 T1200 145 L1200 630 L610 630Z" fill="#393044"/>
+<g fill="none" stroke="#f0ede5" stroke-width="2" opacity=".55">
+<path d="M600 170 Q760 125 900 160 T1200 145"/>
+<path d="M600 245 Q760 205 900 235 T1200 220"/>
+<path d="M600 335 Q760 285 900 325 T1200 310"/>
+<path d="M600 430 Q760 385 900 420 T1200 405"/>
+<path d="M600 525 Q760 475 900 510 T1200 495"/>
+</g>
+<g fill="none" stroke="#aeb9a5" stroke-width="1.5" stroke-dasharray="5 10" opacity=".75"><path d="M720 80V590M930 80V590M1110 80V590"/></g>
+<g fill="#c96546"><circle cx="900" cy="160" r="10"/><circle cx="790" cy="365" r="6"/><circle cx="1060" cy="490" r="6"/></g>
+<g transform="translate(82 72)">
+<circle cx="22" cy="22" r="21" fill="none" stroke="#c96546" stroke-width="2"/>
+<path d="M7 12L17 34L25 19L33 34L39 11" fill="none" stroke="#c96546" stroke-width="3" stroke-linecap="round"/>
+<text x="65" y="29" fill="#f0ede5" font-family="Arial,sans-serif" font-size="24" letter-spacing="6">WESTLORN</text>
+<text x="0" y="160" fill="#c96546" font-family="monospace" font-size="14" letter-spacing="4">INDEPENDENT RESEARCH / SYSTEMS / IP</text>
+<text x="0" y="280" fill="#f0ede5" font-family="Georgia,serif" font-size="96">Look closer.</text>
+<text x="0" y="380" fill="#c96546" font-family="Georgia,serif" font-style="italic" font-size="108">See further.</text>
+<path d="M0 430H420" stroke="#aeb9a5" stroke-width="2"/>
+<text x="0" y="470" fill="#c9c2cb" font-family="monospace" font-size="13" letter-spacing="3">BENEATH THE VISIBLE.</text>
+</g></svg>
