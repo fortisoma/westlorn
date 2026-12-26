@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1714"/><stop offset="1" stop-color="#203b30"/></linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#b59b69" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g transform="translate(850 310)" fill="none" stroke="#b59b69" stroke-opacity=".45">
+    <circle r="210"/><circle r="160"/><circle r="105"/>
+    <ellipse rx="245" ry="92" transform="rotate(-34)"/><ellipse rx="245" ry="92" transform="rotate(48)"/>
+    <path d="M-260 0H260M0-260V260M-180-180L180 180M180-180L-180 180"/>
+    <circle r="18" fill="#b59b69" stroke="none"/>
+  </g>
+  <g transform="translate(90 100)">
+    <path d="M18 0 36 18 18 36 0 18Z" fill="none" stroke="#b59b69" stroke-width="1.5"/>
+    <text x="18" y="24" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#f3f1e9">W</text>
+    <text x="57" y="23" fill="#fbfaf5" font-family="Georgia,serif" font-size="22" letter-spacing="5">WESTLORN</text>
+    <text x="0" y="194" fill="#d1bd91" font-family="monospace" font-size="13" letter-spacing="4">INDEPENDENT RESEARCH · KNOWLEDGE · IP</text>
+    <text x="0" y="294" fill="#fbfaf5" font-family="Georgia,serif" font-size="72">Understand more.</text>
+    <text x="0" y="380" fill="#d1bd91" font-family="Georgia,serif" font-style="italic" font-size="76">See further.</text>
+    <path d="M0 430H340" stroke="#b59b69" stroke-opacity=".6"/>
+    <text x="0" y="466" fill="#a8b0a7" font-family="monospace" font-size="11" letter-spacing="3">RESEARCH WITH PURPOSE. KNOWLEDGE THAT ENDURES.</text>
+  </g>
+</svg>
