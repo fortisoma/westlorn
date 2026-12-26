@@ -85,3 +85,10 @@ test("footer does not imply an unconfigured enquiry channel", () => {
   assert.match(html, /href="#contact">Current focus<\/a>/);
   assert.doesNotMatch(html, /href="#contact">Enquiries<\/a>/);
 });
+
+
+test("progressive reveal content remains visible without JavaScript or when motion is reduced", () => {
+  assert.match(html, /\\.reveal\\{opacity:1;transform:none/);
+  assert.match(html, /document\\.documentElement\\.classList\\.add\\("reveal-motion"\\)/);
+  assert.match(html, /prefers-reduced-motion: reduce/);
+});
