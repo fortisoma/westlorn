@@ -5,28 +5,180 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b18">
   <meta name="description" content="WESTLORN is an independent research, knowledge and intellectual property company. Understand more. See further.">
-  <meta name="robots" content="index,follow">\n  <meta property="og:type" content="website">\n  <meta property="og:title" content="WESTLORN — Understand more. See further.">\n  <meta property="og:description" content="Independent research, knowledge and intellectual property.">\n  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WESTLORN — Understand more. See further.">
+  <meta property="og:description" content="Independent research, knowledge and intellectual property.">
+  <meta property="og:image" content="og-image.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>WESTLORN — Understand more. See further.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <style>
-    :root{--ink:#17231f;--forest:#1c332b;--forest2:#29463a;--paper:#f4f2eb;--paper2:#eae8df;--white:#fffefa;--muted:#68736c;--line:rgba(23,35,31,.16);--gold:#b49a67;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace;--max:1200px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.eyebrow{font:500 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.section-label{display:flex;align-items:center;gap:13px}.section-label:before{content:"";width:27px;height:1px;background:var(--gold)}.display{font:500 clamp(48px,7.2vw,94px)/.99 var(--serif);letter-spacing:-.045em}.heading{font:500 clamp(36px,4.4vw,58px)/1.05 var(--serif);letter-spacing:-.035em}.body-lg{font-size:18px;line-height:1.75;color:#59645d}.small{font-size:13px;line-height:1.7;color:var(--muted)}
-    .topbar{height:78px;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.13);position:absolute;z-index:5;top:0;left:0;width:100%;color:var(--white)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:29px;height:29px;border:1px solid var(--gold);display:grid;place-items:center;transform:rotate(45deg)}.brand-mark span{font:500 13px var(--serif);transform:rotate(-45deg);color:var(--gold)}.brand-name{font:500 17px var(--serif);letter-spacing:.16em}.brand-sub{font:9px var(--mono);letter-spacing:.14em;color:rgba(255,255,255,.55);margin-top:3px}.nav-links{display:flex;align-items:center;gap:31px;font-size:12px;color:rgba(255,255,255,.76)}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--gold)}.nav-cta{border:1px solid rgba(255,255,255,.4);padding:12px 17px;color:white!important}.menu-toggle{display:none;background:none;border:0;color:white;font-size:23px}
-    .hero{min-height:790px;background:var(--ink);color:var(--white);position:relative;overflow:hidden;display:flex;align-items:center;padding:150px 0 105px}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 44%,rgba(91,122,99,.2),transparent 48%),linear-gradient(115deg,transparent 55%,rgba(255,255,255,.025) 55.1%,transparent 55.3%)}.hero-grid{position:absolute;right:-4%;top:14%;width:54%;height:84%;opacity:.46;background-image:linear-gradient(rgba(180,154,103,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(180,154,103,.16) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(90deg,transparent,#000 35%,#000)}.orbit{position:absolute;right:7%;top:20%;width:min(44vw,560px);aspect-ratio:1;border:1px solid rgba(180,154,103,.3);border-radius:50%;transform:rotate(-28deg)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(180,154,103,.23);border-radius:50%;inset:12% -9%;transform:rotate(55deg)}.orbit:after{inset:25% -19%;transform:rotate(-52deg)}.orbit-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);top:15%;left:19%;box-shadow:0 0 25px rgba(180,154,103,.7)}.hero-content{position:relative;z-index:1;max-width:790px}.hero .eyebrow{margin-bottom:31px}.hero h1{max-width:800px;margin:0}.hero h1 em{font-style:normal;color:#c4ad80}.hero-copy{max-width:540px;margin:30px 0 0;color:rgba(255,255,255,.68);font-size:17px;line-height:1.8}.hero-actions{display:flex;gap:14px;align-items:center;margin-top:37px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:16px 20px;font-size:12px;font-weight:600;letter-spacing:.04em;transition:transform .2s,background .2s,border-color .2s}.btn:hover{transform:translateY(-2px)}.btn-gold{background:var(--gold);color:#17231f}.btn-outline{border:1px solid rgba(255,255,255,.3);color:white}.btn-outline:hover{border-color:var(--gold)}.arrow{font-size:17px;line-height:0}.hero-foot{position:absolute;bottom:31px;left:0;right:0;display:flex;justify-content:space-between;color:rgba(255,255,255,.38);font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
-    .ticker{background:var(--forest);color:#e8e6dc;padding:22px 0}.ticker-inner{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}.ticker span{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase}.ticker b{font:500 15px var(--serif);color:#c7b58d}
-    section{padding:118px 0}.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:12%;align-items:start}.intro-aside{padding-top:12px}.intro-aside .eyebrow{margin-bottom:22px}.intro-copy{max-width:690px}.intro-copy p{font-size:19px;line-height:1.8;color:#56625a;margin:0 0 22px}.intro-copy p strong{color:var(--ink);font-weight:600}
-    .principles{background:var(--paper2);padding:76px 0}.principle-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.principle{padding:30px 34px 30px 0}.principle+.principle{border-left:1px solid var(--line);padding-left:34px}.principle .num{font:11px var(--mono);color:var(--gold)}.principle h3{font:500 25px var(--serif);margin:17px 0 10px}.principle p{font-size:13px;line-height:1.75;color:var(--muted);max-width:290px;margin:0}
-    .cap-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:54px}.cap-head .heading{max-width:580px;margin:18px 0 0}.cap-head p{max-width:340px;margin:0 0 5px}.cap-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}.cap-card{padding:34px 38px 38px 0;border-bottom:1px solid var(--line);min-height:245px;position:relative}.cap-card:nth-child(even){padding-left:38px;border-left:1px solid var(--line)}.cap-top{display:flex;justify-content:space-between;align-items:center}.cap-number{font:11px var(--mono);color:var(--gold)}.cap-icon{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--forest);font:18px var(--serif)}.cap-card h3{font:500 27px var(--serif);margin:28px 0 10px}.cap-card p{max-width:460px;font-size:14px;line-height:1.8;color:var(--muted);margin:0}
-    .method{background:var(--forest);color:var(--white);position:relative;overflow:hidden}.method:after{content:"W";position:absolute;right:5%;bottom:-29%;font:600 480px/.8 var(--serif);color:rgba(255,255,255,.025);pointer-events:none}.method .eyebrow{color:#c7b58d}.method .heading{max-width:650px;margin:20px 0 22px}.method-intro{max-width:560px;color:rgba(255,255,255,.65);font-size:15px;line-height:1.8}.steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:72px;border-top:1px solid rgba(255,255,255,.2);position:relative;z-index:1}.step{padding:25px 20px 0 0;position:relative}.step+.step{padding-left:20px;border-left:1px solid rgba(255,255,255,.16)}.step-no{font:10px var(--mono);color:#c7b58d}.step h3{font:500 21px var(--serif);margin:19px 0 9px}.step p{font-size:12px;line-height:1.7;color:rgba(255,255,255,.55);margin:0;max-width:180px}
-    .work{background:var(--paper2)}.work-head{max-width:720px;margin-bottom:53px}.work-head .heading{margin:20px 0}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.work-card{background:var(--white);padding:37px;min-height:245px;border:1px solid rgba(23,35,31,.06);display:flex;flex-direction:column;justify-content:space-between}.work-card .eyebrow{color:#9b8457}.work-card h3{font:500 27px var(--serif);margin:20px 0 9px}.work-card p{font-size:13px;line-height:1.75;color:var(--muted);max-width:420px;margin:0}.work-card .tag{font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#8a9189;margin-top:28px}
-    .boundary-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:start}.boundary-grid .heading{margin:18px 0 22px}.boundary-list{border-top:1px solid var(--line)}.boundary-row{display:grid;grid-template-columns:26px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.check{color:#8b784f;font-size:16px}.boundary-row p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}.boundary-row strong{color:var(--ink)}
-    .cta{background:#e3e0d5;padding:95px 0}.cta-inner{display:flex;align-items:end;justify-content:space-between;gap:40px}.cta h2{font:500 clamp(39px,5vw,64px)/1.03 var(--serif);letter-spacing:-.035em;max-width:650px;margin:20px 0 0}.cta p{max-width:360px;font-size:14px;line-height:1.8;color:var(--muted)}.cta .btn{margin-top:17px}
-    footer{background:var(--ink);color:var(--white);padding:54px 0 26px}.footer-top{display:flex;justify-content:space-between;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.14)}.footer-note{font:500 24px/1.3 var(--serif);max-width:340px;color:rgba(255,255,255,.7)}.footer-links{display:flex;gap:65px}.footer-col{display:flex;flex-direction:column;gap:12px;font-size:12px;color:rgba(255,255,255,.55)}.footer-col strong{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.footer-col a:hover{color:white}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;color:rgba(255,255,255,.38);font:10px var(--mono);letter-spacing:.04em}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:850px){.wrap{width:min(var(--max),calc(100% - 42px))}.nav-links{gap:18px}.hero{min-height:730px}.orbit{right:-14%;width:62vw;opacity:.65}.intro-grid,.boundary-grid{grid-template-columns:1fr;gap:38px}.intro-aside{max-width:550px}.steps{grid-template-columns:repeat(3,1fr);row-gap:28px}.step:nth-child(4){border-left:0;padding-left:0}.cta-inner{align-items:start;flex-direction:column;gap:20px}.cta p{margin:0}}
-    @media(max-width:620px){.wrap{width:calc(100% - 40px)}.topbar{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;background:var(--ink);padding:24px 22px 30px;flex-direction:column;align-items:stretch;gap:22px;border-top:1px solid rgba(255,255,255,.12)}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{min-height:720px;padding:130px 0 100px}.hero-grid{width:100%;right:-25%;opacity:.5}.orbit{width:90vw;right:-48%;top:19%;opacity:.4}.display{font-size:clamp(49px,14vw,72px)}.hero-copy{font-size:15px}.hero-foot{font-size:8px}.ticker-inner{justify-content:flex-start;gap:13px 20px}.ticker span{font-size:8px}.ticker b{font-size:13px}section{padding:82px 0}.intro-copy p{font-size:16px}.principle-grid{grid-template-columns:1fr}.principle{padding:24px 0}.principle+.principle{border-left:0;border-top:1px solid var(--line);padding-left:0}.cap-head{display:block}.cap-head p{margin-top:20px}.cap-grid{grid-template-columns:1fr}.cap-card,.cap-card:nth-child(even){padding:27px 0;min-height:0;border-left:0}.cap-card h3{margin-top:20px}.steps{grid-template-columns:1fr 1fr;margin-top:48px}.step,.step+.step{padding:20px 12px 0 0;border-left:0}.step:nth-child(even){padding-left:14px;border-left:1px solid rgba(255,255,255,.16)}.work-grid{grid-template-columns:1fr}.work-card{padding:29px;min-height:220px}.cta{padding:76px 0}.footer-top{flex-direction:column}.footer-links{gap:36px;flex-wrap:wrap}.footer-bottom{flex-direction:column;gap:9px}}
+    :root {
+      --ink:#14201c; --deep:#0d1714; --forest:#203b30; --forest2:#2b4b3c;
+      --paper:#f3f1e9; --paper2:#e9e7dd; --white:#fbfaf5; --muted:#667168;
+      --line:rgba(20,32,28,.17); --gold:#b59b69; --gold-light:#d1bd91;
+      --serif:"Playfair Display",Georgia,serif; --sans:"DM Sans",Arial,sans-serif;
+      --mono:"DM Mono",monospace; --max:1280px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:86px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    .wrap{width:min(var(--max),calc(100% - 88px));margin-inline:auto}
+    .mono{font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase}
+    .eyebrow{display:flex;align-items:center;gap:13px;color:#9b8355}
+    .eyebrow:before{content:"";width:27px;height:1px;background:currentColor}
+    .serif{font-family:var(--serif);font-weight:500;letter-spacing:-.045em}
+    .display{font:500 clamp(56px,8.3vw,116px)/.96 var(--serif);letter-spacing:-.065em}
+    .h2{font:500 clamp(39px,5.3vw,70px)/1.04 var(--serif);letter-spacing:-.05em}
+    .body-lg{font-size:18px;line-height:1.8;color:#5e6961}
+    .muted{color:var(--muted)}
+    .topbar{height:82px;position:absolute;z-index:20;inset:0 0 auto;color:var(--white);border-bottom:1px solid rgba(255,255,255,.13)}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:15px}
+    .brand-symbol{width:34px;height:34px;display:grid;place-items:center;position:relative;color:var(--gold-light);font:500 19px var(--serif)}
+    .brand-symbol:before{content:"";position:absolute;inset:2px;border:1px solid var(--gold);transform:rotate(45deg)}
+    .brand-symbol span{position:relative}
+    .brand-word{font:500 17px var(--serif);letter-spacing:.19em}
+    .brand-descriptor{font:9px var(--mono);letter-spacing:.12em;color:rgba(255,255,255,.48);margin-top:4px}
+    .nav-links{display:flex;align-items:center;gap:32px;font-size:12px;color:rgba(255,255,255,.72)}
+    .nav-links a{transition:color .2s}
+    .nav-links a:hover{color:var(--gold-light)}
+    .nav-cta{border:1px solid rgba(255,255,255,.42);padding:12px 16px;color:white}
+    .menu-toggle{display:none;background:none;border:0;color:white;font-size:23px}
+    .hero{min-height:850px;background:var(--deep);color:var(--white);position:relative;overflow:hidden;display:flex;align-items:center;padding:160px 0 105px}
+    .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 72% 47%,rgba(66,103,78,.22),transparent 43%),linear-gradient(115deg,transparent 54%,rgba(255,255,255,.025) 54.1%,transparent 54.3%)}
+    .hero-grid{position:absolute;inset:0 0 0 39%;opacity:.22;background-image:linear-gradient(rgba(181,155,105,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(181,155,105,.2) 1px,transparent 1px);background-size:76px 76px;mask-image:linear-gradient(90deg,transparent,#000 38%,#000)}
+    .hero-layout{position:relative;z-index:2;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:3.5%}
+    .hero-copy{position:relative;z-index:2}
+    .hero-copy .eyebrow{color:var(--gold-light);margin-bottom:32px}
+    .hero h1{max-width:760px;margin:0}
+    .hero h1 em{font-style:italic;color:var(--gold-light)}
+    .hero-intro{max-width:510px;margin:31px 0 0;color:rgba(255,255,255,.65);font-size:17px;line-height:1.85}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:38px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:25px;padding:16px 20px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;transition:transform .2s,background .2s,border-color .2s}
+    .button:hover{transform:translateY(-2px)}
+    .button-gold{background:var(--gold);color:var(--deep)}
+    .button-gold:hover{background:var(--gold-light)}
+    .button-outline{border:1px solid rgba(255,255,255,.32);color:white}
+    .button-outline:hover{border-color:var(--gold-light)}
+    .arrow{font-size:17px;line-height:0}
+    .hero-art{min-height:510px;position:relative;display:grid;place-items:center}
+    .atlas-frame{width:min(100%,560px);aspect-ratio:1.05;position:relative}
+    .atlas-frame svg{width:100%;height:100%;overflow:visible}
+    .atlas-caption{position:absolute;left:5%;bottom:4%;font:9px var(--mono);letter-spacing:.14em;color:rgba(255,255,255,.42);text-transform:uppercase}
+    .atlas-coordinate{position:absolute;right:4%;top:8%;font:9px var(--mono);color:rgba(255,255,255,.38);writing-mode:vertical-rl;letter-spacing:.14em}
+    .hero-foot{position:absolute;bottom:28px;left:0;right:0;display:flex;justify-content:space-between;color:rgba(255,255,255,.35);font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+    .signal-strip{background:var(--forest);color:#e7e4d9;padding:24px 0}
+    .signal-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .signal-inner span{font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+    .signal-inner b{font:500 16px var(--serif);color:var(--gold-light)}
+    section{padding:126px 0}
+    .intro{display:grid;grid-template-columns:.72fr 1.28fr;gap:12%;align-items:start}
+    .intro-aside{padding-top:8px}
+    .intro-aside .eyebrow{margin-bottom:25px}
+    .index-note{max-width:245px;font:12px/1.9 var(--mono);color:#81877d}
+    .intro-main h2{max-width:850px;margin:0 0 32px}
+    .intro-main h2 em{color:#8b7954}
+    .intro-main p{max-width:770px;margin:0 0 19px;font-size:17px;line-height:1.9;color:#5c675f}
+    .intro-main strong{color:var(--ink);font-weight:600}
+    .quote-band{background:var(--paper2);padding:78px 0}
+    .quote-layout{display:grid;grid-template-columns:1fr 2fr;gap:10%;align-items:center}
+    .quote-mark{font:italic 110px/.7 var(--serif);color:var(--gold)}
+    .quote-text{font:500 clamp(28px,3.5vw,45px)/1.25 var(--serif);letter-spacing:-.035em;max-width:850px}
+    .quote-credit{margin-top:22px;color:#7b8178}
+    .capabilities-head{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:62px}
+    .capabilities-head h2{max-width:680px;margin:19px 0 0}
+    .capabilities-head p{max-width:330px;margin:0 0 5px}
+    .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .cap-card{min-height:270px;padding:30px 30px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;transition:background .25s}
+    .cap-card:hover{background:rgba(255,255,255,.48)}
+    .cap-top{display:flex;align-items:center;justify-content:space-between}
+    .cap-no{font:10px var(--mono);letter-spacing:.1em;color:#9b8355}
+    .cap-glyph{width:40px;height:40px;border:1px solid rgba(32,59,48,.24);border-radius:50%;display:grid;place-items:center;color:var(--forest);font:19px var(--serif)}
+    .cap-card h3{font:500 25px var(--serif);margin:37px 0 12px}
+    .cap-card p{font-size:13px;line-height:1.85;color:#69736b;margin:0;max-width:330px}
+    .field-section{background:var(--deep);color:var(--white);overflow:hidden;position:relative}
+    .field-section:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 50%,rgba(50,87,66,.25),transparent 48%)}
+    .field-head{position:relative;z-index:1;max-width:720px}
+    .field-head .eyebrow{color:var(--gold-light)}
+    .field-head h2{margin:20px 0}
+    .field-head p{max-width:550px;color:rgba(255,255,255,.62);font-size:15px;line-height:1.85}
+    .field-explorer{position:relative;z-index:1;margin-top:60px;display:grid;grid-template-columns:1.15fr .85fr;border:1px solid rgba(255,255,255,.17);min-height:430px}
+    .field-visual{position:relative;display:grid;place-items:center;min-height:430px;border-right:1px solid rgba(255,255,255,.15);overflow:hidden}
+    .field-visual:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(181,155,105,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(181,155,105,.12) 1px,transparent 1px);background-size:46px 46px;opacity:.55}
+    .field-visual svg{width:min(90%,570px);position:relative;z-index:1}
+    .field-panel{padding:42px;display:flex;flex-direction:column;justify-content:center}
+    .field-panel .mono{color:var(--gold-light)}
+    .field-panel h3{font:500 34px/1.12 var(--serif);margin:20px 0 14px}
+    .field-panel p{font-size:13px;line-height:1.85;color:rgba(255,255,255,.6);max-width:390px;min-height:72px}
+    .field-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+    .field-choice{background:transparent;border:1px solid rgba(255,255,255,.24);color:rgba(255,255,255,.68);padding:10px 12px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all .2s}
+    .field-choice:hover,.field-choice[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+    .field-footnote{margin-top:23px;font:9px var(--mono);letter-spacing:.1em;color:rgba(255,255,255,.35);text-transform:uppercase}
+    .method-section{background:var(--paper2)}
+    .method-top{display:grid;grid-template-columns:1fr 1fr;gap:12%;align-items:end;margin-bottom:66px}
+    .method-top h2{margin:20px 0 0;max-width:590px}
+    .method-top p{max-width:440px;margin:0 0 5px}
+    .method-rail{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(20,32,28,.28)}
+    .method-step{padding:25px 23px 0 0;position:relative}
+    .method-step+.method-step{padding-left:23px;border-left:1px solid var(--line)}
+    .method-step:before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+    .method-step+.method-step:before{left:23px}
+    .method-step .mono{color:#9b8355}
+    .method-step h3{font:500 23px var(--serif);margin:20px 0 10px}
+    .method-step p{font-size:12px;line-height:1.8;color:#6b756d;margin:0;max-width:190px}
+    .outputs-head{max-width:720px;margin-bottom:55px}
+    .outputs-head h2{margin:20px 0}
+    .output-list{border-top:1px solid var(--line)}
+    .output-row{display:grid;grid-template-columns:80px 1fr 1fr 35px;gap:25px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .2s}
+    .output-row:hover{padding-inline:12px}
+    .output-no{font:10px var(--mono);color:#9b8355}
+    .output-row h3{font:500 25px var(--serif);margin:0}
+    .output-row p{font-size:13px;line-height:1.75;color:#69736b;margin:0;max-width:480px}
+    .output-arrow{font-size:20px;color:#9b8355;text-align:right}
+    .integrity{background:var(--forest);color:var(--white)}
+    .integrity-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:12%}
+    .integrity .eyebrow{color:var(--gold-light)}
+    .integrity h2{margin:20px 0}
+    .integrity-intro{font-size:15px;line-height:1.85;color:rgba(255,255,255,.62);max-width:450px}
+    .integrity-list{border-top:1px solid rgba(255,255,255,.22)}
+    .integrity-item{display:grid;grid-template-columns:42px 1fr;gap:17px;padding:21px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+    .integrity-item .mono{color:var(--gold-light);padding-top:3px}
+    .integrity-item h3{font:500 20px var(--serif);margin:0 0 7px}
+    .integrity-item p{font-size:12px;line-height:1.8;color:rgba(255,255,255,.58);margin:0;max-width:510px}
+    .closing{background:#e3e0d5;padding:105px 0}
+    .closing-layout{display:flex;justify-content:space-between;align-items:end;gap:50px}
+    .closing h2{font:500 clamp(42px,6vw,78px)/1.02 var(--serif);letter-spacing:-.055em;max-width:760px;margin:20px 0 0}
+    .closing-copy{max-width:340px}
+    .closing-copy p{font-size:14px;line-height:1.85;color:#69736b;margin:0 0 22px}
+    .closing .button{background:var(--forest);color:white}
+    .closing .button:hover{background:var(--deep)}
+    footer{background:var(--deep);color:var(--white);padding:58px 0 25px}
+    .footer-main{display:flex;justify-content:space-between;gap:50px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.15)}
+    .footer-claim{font:500 27px/1.3 var(--serif);color:rgba(255,255,255,.65);margin:27px 0 0}
+    .footer-nav{display:flex;gap:70px}
+    .footer-col{display:flex;flex-direction:column;gap:13px;font-size:12px;color:rgba(255,255,255,.55)}
+    .footer-col strong{font:9px var(--mono);letter-spacing:.15em;color:var(--gold-light);text-transform:uppercase;margin-bottom:5px}
+    .footer-col a:hover{color:white}
+    .footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;color:rgba(255,255,255,.34);font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.is-visible{opacity:1;transform:none}
+    @media(max-width:980px){
+      .wrap{width:calc(100% - 56px)}.hero-layout{grid-template-columns:1fr 1fr;gap:0}.display{font-size:clamp(55px,8vw,88px)}.hero-art{min-height:430px}.cap-grid{grid-template-columns:repeat(2,1fr)}.field-panel{padding:30px}.field-explorer{grid-template-columns:1fr 1fr}.method-step{padding-right:13px}.method-step+.method-step{padding-left:13px}.method-step+.method-step:before{left:13px}.footer-nav{gap:38px}
+    }
+    @media(max-width:700px){
+      .wrap{width:calc(100% - 40px)}.topbar{height:72px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:71px;left:0;right:0;background:var(--deep);padding:25px 22px 30px;flex-direction:column;align-items:stretch;gap:22px;border-top:1px solid rgba(255,255,255,.12)}.nav-links.is-open{display:flex}.nav-cta{text-align:center}
+      .hero{min-height:unset;padding:137px 0 92px}.hero-layout{grid-template-columns:1fr}.hero-art{min-height:310px;margin-top:12px}.atlas-frame{width:min(86%,420px)}.hero-intro{font-size:15px}.hero-foot{font-size:8px}.hero-foot span:last-child{display:none}
+      section{padding:86px 0}.intro{grid-template-columns:1fr;gap:35px}.index-note{max-width:440px}.intro-main p{font-size:15px}.quote-band{padding:58px 0}.quote-layout{grid-template-columns:1fr;gap:14px}.quote-mark{font-size:78px}.capabilities-head,.method-top{display:block}.capabilities-head p,.method-top p{margin-top:22px}.cap-grid{grid-template-columns:1fr}.cap-card{min-height:0;padding:27px 23px}.cap-card h3{margin-top:24px}.field-explorer{grid-template-columns:1fr}.field-visual{min-height:300px;border-right:0;border-bottom:1px solid rgba(255,255,255,.15)}.field-panel{padding:29px 24px 32px}.field-panel h3{font-size:30px}.method-rail{grid-template-columns:1fr 1fr;row-gap:34px}.method-step{padding:21px 14px 0 0}.method-step+.method-step{padding-left:14px}.method-step:nth-child(odd){border-left:0;padding-left:0}.method-step:nth-child(odd):before{left:0}.method-step:nth-child(even):before{left:14px}.method-step p{max-width:260px}
+      .output-row{grid-template-columns:35px 1fr 25px;gap:12px;padding:21px 0}.output-row p{grid-column:2;grid-row:2}.output-arrow{grid-column:3;grid-row:1}.output-row h3{font-size:21px}.integrity-layout{grid-template-columns:1fr;gap:40px}.closing{padding:75px 0}.closing-layout{display:block}.closing-copy{margin-top:29px}.footer-main{flex-direction:column}.footer-nav{gap:38px;flex-wrap:wrap}.footer-bottom{flex-direction:column;gap:10px}
+    }
+    @media(max-width:390px){.display{font-size:52px}.hero-art{min-height:270px}.method-rail{grid-template-columns:1fr}.method-step,.method-step+.method-step{padding:20px 0 0;border-left:0}.method-step+.method-step:before{left:0}.field-controls{gap:6px}.field-choice{font-size:8px;padding:9px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -34,110 +186,239 @@
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="#home" aria-label="WESTLORN home">
-        <span class="brand-mark"><span>W</span></span>
-        <span><span class="brand-name">WESTLORN</span><span class="brand-sub">RESEARCH · KNOWLEDGE · IP</span></span>
+        <span class="brand-symbol"><span>W</span></span>
+        <span><span class="brand-word">WESTLORN</span><span class="brand-descriptor">RESEARCH · KNOWLEDGE · IP</span></span>
       </a>
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#method">Method</a><a href="#work">Our work</a><a class="nav-cta" href="#contact">Start a conversation <span class="arrow">↗</span></a>
+        <a href="#about">Perspective</a><a href="#capabilities">Capabilities</a><a href="#method">Method</a><a href="#work">Knowledge assets</a><a class="nav-cta" href="#contact">Make an enquiry <span class="arrow">↗</span></a>
       </nav>
     </div>
   </header>
   <main>
     <section class="hero" id="home">
-      <div class="hero-grid"></div><div class="orbit"><span class="orbit-dot"></span></div>
-      <div class="wrap"><div class="hero-content">
-        <div class="eyebrow">Independent research · Knowledge · Intellectual property</div>
-        <h1 class="display">Understand more.<br><em>See further.</em></h1>
-        <p class="hero-copy">We investigate complex subjects, connect meaningful evidence and develop knowledge into enduring intellectual assets.</p>
-        <div class="hero-actions"><a class="btn btn-gold" href="#about">Discover WESTLORN <span class="arrow">↗</span></a><a class="btn btn-outline" href="#capabilities">Explore our capabilities <span class="arrow">↓</span></a></div>
-      </div></div>
-      <div class="wrap hero-foot"><span>Research with purpose</span><span>Knowledge made useful</span><span>01 — 05</span></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow mono">Independent research · Knowledge · Intellectual property</div>
+          <h1 class="display">Understand more.<br><em>See further.</em></h1>
+          <p class="hero-intro">We explore complex questions, connect meaningful evidence and develop knowledge into enduring intellectual assets.</p>
+          <div class="hero-actions"><a class="button button-gold" href="#about">Discover WESTLORN <span class="arrow">↗</span></a><a class="button button-outline" href="#capabilities">Explore our work <span class="arrow">↓</span></a></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract cartographic illustration representing connected knowledge">
+          <div class="atlas-frame">
+            <span class="atlas-coordinate">FIELD NOTES / 001 — 006</span>
+            <svg viewBox="0 0 600 570" role="img" aria-labelledby="atlas-title atlas-desc">
+              <title id="atlas-title">The architecture of understanding</title>
+              <desc id="atlas-desc">An original abstract map of interconnected research paths, evidence points and knowledge nodes.</desc>
+              <defs>
+                <linearGradient id="goldLine" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d1bd91" stop-opacity=".12"/><stop offset=".5" stop-color="#c2a875"/><stop offset="1" stop-color="#d1bd91" stop-opacity=".1"/></linearGradient>
+                <radialGradient id="nodeGlow"><stop offset="0" stop-color="#d7c391" stop-opacity=".7"/><stop offset="1" stop-color="#d7c391" stop-opacity="0"/></radialGradient>
+              </defs>
+              <g fill="none" stroke="url(#goldLine)" stroke-width="1">
+                <path d="M62 301C116 180 171 131 270 128S431 177 520 75"/>
+                <path d="M52 397C145 330 195 264 280 279S433 371 548 288"/>
+                <path d="M89 117C180 200 194 389 308 438S455 443 530 500"/>
+                <path d="M126 43C196 119 249 186 330 203S465 194 562 149"/>
+                <path d="M35 235C157 249 191 84 319 83S433 133 567 226"/>
+                <path d="M90 500C177 447 205 345 310 343S442 385 505 545"/>
+                <path d="M170 23C147 166 362 191 385 286S323 441 360 550"/>
+                <path d="M23 350C135 374 192 480 294 488S451 425 577 392"/>
+              </g>
+              <g fill="none" stroke="#d1bd91" stroke-opacity=".17">
+                <circle cx="300" cy="285" r="220"/><circle cx="300" cy="285" r="178"/><circle cx="300" cy="285" r="132"/><circle cx="300" cy="285" r="84"/>
+                <ellipse cx="300" cy="285" rx="230" ry="112" transform="rotate(-31 300 285)"/>
+                <ellipse cx="300" cy="285" rx="230" ry="112" transform="rotate(49 300 285)"/>
+              </g>
+              <g stroke="#d1bd91" stroke-opacity=".5" stroke-width="1">
+                <path d="M300 18V552M18 285H582" stroke-dasharray="2 8"/>
+                <path d="M300 285L470 114M300 285L105 430M300 285L498 407M300 285L165 90" stroke-dasharray="3 7"/>
+              </g>
+              <g fill="#d1bd91" font-family="DM Mono,monospace" font-size="9" letter-spacing="2">
+                <text x="309" y="28">N / 01</text><text x="506" y="276">E / 02</text><text x="291" y="566">S / 03</text><text x="20" y="276">W / 04</text>
+                <text x="390" y="75" opacity=".65">SIGNAL</text><text x="52" y="461" opacity=".65">CONTEXT</text>
+              </g>
+              <g>
+                <circle cx="300" cy="285" r="46" fill="url(#nodeGlow)"/>
+                <circle cx="300" cy="285" r="12" fill="#d1bd91"/>
+                <circle cx="300" cy="285" r="23" fill="none" stroke="#d1bd91" stroke-opacity=".8"/>
+                <circle cx="470" cy="114" r="5" fill="#d1bd91"/><circle cx="105" cy="430" r="4" fill="#d1bd91"/>
+                <circle cx="498" cy="407" r="4" fill="#d1bd91"/><circle cx="165" cy="90" r="4" fill="#d1bd91"/>
+                <circle cx="270" cy="128" r="3" fill="#d1bd91"/><circle cx="520" cy="75" r="3" fill="#d1bd91"/>
+                <circle cx="280" cy="279" r="4" fill="#f3f1e9"/><circle cx="385" cy="286" r="3" fill="#d1bd91"/>
+              </g>
+            </svg>
+            <div class="atlas-caption">A cartography of connected ideas</div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap hero-foot"><span>Research with purpose</span><span>Knowledge made useful</span><span>WESTLORN / EST. 2026</span></div>
     </section>
-    <div class="ticker"><div class="wrap ticker-inner"><span>Observe carefully</span><b>·</b><span>Question deeply</span><b>·</b><span>Connect insight</span><b>·</b><span>Build what lasts</span></div></div>
+    <div class="signal-strip"><div class="wrap signal-inner"><span>Observe carefully</span><b>·</b><span>Question deeply</span><b>·</b><span>Connect insight</span><b>·</b><span>Build what lasts</span></div></div>
     <section id="about">
-      <div class="wrap intro-grid reveal">
-        <div class="intro-aside"><div class="eyebrow section-label">01 / The company</div><p class="small">A research and knowledge enterprise built around one conviction: better understanding creates better possibilities.</p></div>
-        <div class="intro-copy"><h2 class="heading">Knowledge should do more than inform. It should <em>advance</em> what becomes possible.</h2><p>WESTLORN is an independent research, knowledge and intellectual property company. We explore questions that matter, examine the evidence behind them and organise what is learned into work that can be understood, applied and built upon.</p><p>Our focus is the full journey from <strong>question to evidence, evidence to insight, and insight to enduring intellectual value.</strong></p><p>That value may take the form of original research, carefully developed frameworks, specialist publications, structured knowledge resources or intellectual property with a clear purpose.</p></div>
-      </div>
-    </section>
-    <section class="principles">
-      <div class="wrap principle-grid reveal">
-        <article class="principle"><span class="num">01 / RIGOUR</span><h3>Evidence before assertion.</h3><p>We distinguish what is known, what is inferred and what remains uncertain. Confidence should follow the quality of the evidence.</p></article>
-        <article class="principle"><span class="num">02 / SYNTHESIS</span><h3>Connections create insight.</h3><p>We bring disciplines, sources and perspectives together to reveal patterns that isolated information can miss.</p></article>
-        <article class="principle"><span class="num">03 / UTILITY</span><h3>Understanding into action.</h3><p>We shape knowledge into clear, reusable work that supports learning, decisions and further development.</p></article>
-      </div>
-    </section>
-    <section id="capabilities">
-      <div class="wrap">
-        <div class="cap-head reveal"><div><div class="eyebrow section-label">02 / What we do</div><h2 class="heading">From difficult questions to useful knowledge.</h2></div><p class="body-lg">A connected set of capabilities for discovering, developing, preserving and putting knowledge to work.</p></div>
-        <div class="cap-grid reveal">
-          <article class="cap-card"><div class="cap-top"><span class="cap-number">01 — RESEARCH</span><span class="cap-icon">⌕</span></div><h3>Research & investigation</h3><p>Structured inquiry into complex subjects, markets, systems and emerging ideas. We frame questions, assess sources and build a defensible picture of what the evidence supports.</p></article>
-          <article class="cap-card"><div class="cap-top"><span class="cap-number">02 — SYNTHESIS</span><span class="cap-icon">⌘</span></div><h3>Knowledge synthesis</h3><p>Connecting findings across sources and disciplines to produce coherent explanations, conceptual frameworks and decision-useful understanding.</p></article>
-          <article class="cap-card"><div class="cap-top"><span class="cap-number">03 — INFRASTRUCTURE</span><span class="cap-icon">▦</span></div><h3>Knowledge systems</h3><p>Designing structured libraries, archives, taxonomies and knowledge resources that make important information easier to find, maintain and reuse.</p></article>
-          <article class="cap-card"><div class="cap-top"><span class="cap-number">04 — PUBLISHING</span><span class="cap-icon">✳</span></div><h3>Publications & education</h3><p>Turning substantiated research into reports, briefings, explainers and learning materials that make complex subjects accessible without losing their nuance.</p></article>
-          <article class="cap-card"><div class="cap-top"><span class="cap-number">05 — DEVELOPMENT</span><span class="cap-icon">◇</span></div><h3>Intellectual property development</h3><p>Developing original methodologies, models, frameworks and other knowledge assets, with attention to provenance, authorship and rights.</p></article>
-          <article class="cap-card"><div class="cap-top"><span class="cap-number">06 — COMMERCIALISATION</span><span class="cap-icon">↗</span></div><h3>Knowledge commercialisation</h3><p>Exploring responsible routes to value through research services, subscriptions, licensing, specialist resources and commissioned knowledge work.</p></article>
+      <div class="wrap intro reveal">
+        <aside class="intro-aside"><div class="eyebrow mono">01 / The perspective</div><p class="index-note">A research and knowledge enterprise built around one conviction: better understanding creates better possibilities.</p></aside>
+        <div class="intro-main">
+          <h2 class="h2 serif">Knowledge should do more than inform. It should <em>change what becomes possible.</em></h2>
+          <p>WESTLORN is an independent research, knowledge and intellectual property company. We examine questions that matter, investigate the evidence behind them and organise what is learned into work that can be understood, applied and built upon.</p>
+          <p>Our focus is the journey from <strong>question to evidence, evidence to insight, and insight to enduring intellectual value.</strong> We bring rigour to discovery and imagination to what can be developed from it.</p>
+          <p>That value may take the form of original research, carefully developed frameworks, specialist publications, structured knowledge resources or intellectual property with a clear purpose.</p>
         </div>
       </div>
     </section>
-    <section class="method" id="method">
+    <section class="quote-band"><div class="wrap quote-layout reveal"><div class="quote-mark">“</div><div><div class="quote-text">The quality of a conclusion depends on the quality of the questions, the evidence and the thinking that connects them.</div><div class="quote-credit mono">A WESTLORN PRINCIPLE / 001</div></div></div></section>
+    <section id="capabilities">
       <div class="wrap">
-        <div class="reveal"><div class="eyebrow section-label">03 / How we work</div><h2 class="heading">A disciplined path from curiosity to contribution.</h2><p class="method-intro">Good research is not a collection of interesting facts. It is a transparent process that makes its reasoning, limitations and outputs clear.</p></div>
-        <div class="steps reveal">
-          <article class="step"><span class="step-no">01</span><h3>Frame</h3><p>Define the question, scope, context and standard of evidence.</p></article>
-          <article class="step"><span class="step-no">02</span><h3>Investigate</h3><p>Find, assess and preserve relevant sources and observations.</p></article>
-          <article class="step"><span class="step-no">03</span><h3>Synthesise</h3><p>Test interpretations, connect findings and identify uncertainty.</p></article>
-          <article class="step"><span class="step-no">04</span><h3>Develop</h3><p>Shape validated insight into useful research and knowledge assets.</p></article>
-          <article class="step"><span class="step-no">05</span><h3>Steward</h3><p>Document provenance, maintain quality and enable responsible reuse.</p></article>
+        <div class="capabilities-head reveal"><div><div class="eyebrow mono">02 / Areas of capability</div><h2 class="h2 serif">From difficult questions to <em>useful knowledge.</em></h2></div><p class="body-lg">A connected set of capabilities for discovering, developing, preserving and putting knowledge to work.</p></div>
+        <div class="cap-grid reveal">
+          <article class="cap-card"><div class="cap-top"><span class="cap-no">01 — DISCOVERY</span><span class="cap-glyph">⌕</span></div><h3>Research & investigation</h3><p>Structured inquiry into complex subjects, markets, systems and emerging ideas. Frame questions, assess sources and build a defensible picture of what the evidence supports.</p></article>
+          <article class="cap-card"><div class="cap-top"><span class="cap-no">02 — CONNECTION</span><span class="cap-glyph">⌘</span></div><h3>Knowledge synthesis</h3><p>Bring findings across sources and disciplines together to produce coherent explanations, conceptual frameworks and decision-useful understanding.</p></article>
+          <article class="cap-card"><div class="cap-top"><span class="cap-no">03 — STRUCTURE</span><span class="cap-glyph">▦</span></div><h3>Knowledge systems</h3><p>Design structured libraries, archives, taxonomies and knowledge resources that make important information easier to find, maintain and reuse.</p></article>
+          <article class="cap-card"><div class="cap-top"><span class="cap-no">04 — EXPRESSION</span><span class="cap-glyph">✳</span></div><h3>Publishing & education</h3><p>Translate substantiated research into reports, briefings, explainers and learning materials that make complex subjects accessible without losing nuance.</p></article>
+          <article class="cap-card"><div class="cap-top"><span class="cap-no">05 — CREATION</span><span class="cap-glyph">◇</span></div><h3>Intellectual property development</h3><p>Develop original methodologies, models, frameworks and other knowledge assets, with attention to provenance, authorship and rights.</p></article>
+          <article class="cap-card"><div class="cap-top"><span class="cap-no">06 — APPLICATION</span><span class="cap-glyph">↗</span></div><h3>Knowledge commercialisation</h3><p>Explore responsible routes to value through research services, subscriptions, licensing, specialist resources and commissioned knowledge work.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="field-section" aria-labelledby="field-title">
+      <div class="wrap">
+        <div class="field-head reveal"><div class="eyebrow mono">03 / The knowledge field</div><h2 class="h2 serif" id="field-title">Insight lives in the <em>connections.</em></h2><p>One question can open several lines of inquiry. Explore how evidence, context, interpretation and application connect to form a more complete understanding.</p></div>
+        <div class="field-explorer reveal">
+          <div class="field-visual">
+            <svg viewBox="0 0 560 390" role="img" aria-label="Interactive diagram linking question, evidence, insight and application">
+              <defs><filter id="softGlow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+              <g fill="none" stroke="#b59b69" stroke-opacity=".35" stroke-width="1.2">
+                <path d="M280 194L125 85L425 85L280 194L125 305L425 305L280 194"/>
+                <path d="M125 85L125 305M425 85L425 305M125 85L425 305M425 85L125 305" stroke-dasharray="4 7"/>
+                <circle cx="280" cy="194" r="118" stroke-opacity=".2"/><circle cx="280" cy="194" r="164" stroke-opacity=".13"/>
+              </g>
+              <g fill="#d1bd91" font-family="DM Mono,monospace" font-size="10" letter-spacing="1.5">
+                <text x="280" y="28" text-anchor="middle">THE INQUIRY</text><text x="280" y="370" text-anchor="middle">THE OUTCOME</text>
+                <text x="23" y="197" opacity=".65">CONTEXT</text><text x="537" y="197" text-anchor="end" opacity=".65">APPLICATION</text>
+              </g>
+              <g class="diagram-node" data-node="question" tabindex="0" role="button" aria-label="Explore question" style="cursor:pointer">
+                <circle cx="280" cy="194" r="42" fill="#b59b69" fill-opacity=".15" stroke="#d1bd91" stroke-width="1.5"/>
+                <circle cx="280" cy="194" r="30" fill="#b59b69" fill-opacity=".12"/>
+                <text x="280" y="198" text-anchor="middle" fill="#f3f1e9" font-family="DM Mono,monospace" font-size="10">ASK</text>
+              </g>
+              <g class="diagram-node" data-node="evidence" tabindex="0" role="button" aria-label="Explore evidence" style="cursor:pointer">
+                <circle cx="125" cy="85" r="30" fill="#203b30" stroke="#b59b69" stroke-width="1.5"/>
+                <text x="125" y="89" text-anchor="middle" fill="#f3f1e9" font-family="DM Mono,monospace" font-size="9">PROVE</text>
+              </g>
+              <g class="diagram-node" data-node="context" tabindex="0" role="button" aria-label="Explore context" style="cursor:pointer">
+                <circle cx="425" cy="85" r="30" fill="#203b30" stroke="#b59b69" stroke-width="1.5"/>
+                <text x="425" y="89" text-anchor="middle" fill="#f3f1e9" font-family="DM Mono,monospace" font-size="9">PLACE</text>
+              </g>
+              <g class="diagram-node" data-node="insight" tabindex="0" role="button" aria-label="Explore insight" style="cursor:pointer">
+                <circle cx="125" cy="305" r="30" fill="#203b30" stroke="#b59b69" stroke-width="1.5"/>
+                <text x="125" y="309" text-anchor="middle" fill="#f3f1e9" font-family="DM Mono,monospace" font-size="9">SENSE</text>
+              </g>
+              <g class="diagram-node" data-node="application" tabindex="0" role="button" aria-label="Explore application" style="cursor:pointer">
+                <circle cx="425" cy="305" r="30" fill="#203b30" stroke="#b59b69" stroke-width="1.5"/>
+                <text x="425" y="309" text-anchor="middle" fill="#f3f1e9" font-family="DM Mono,monospace" font-size="9">BUILD</text>
+              </g>
+              <circle cx="280" cy="194" r="5" fill="#fffefa" filter="url(#softGlow)"/>
+            </svg>
+          </div>
+          <div class="field-panel" aria-live="polite">
+            <div class="mono" id="field-kicker">START WITH A QUESTION / 01</div>
+            <h3 id="field-heading">Begin with what matters.</h3>
+            <p id="field-description">A useful investigation starts by defining the real question: its context, boundaries, assumptions and the kind of answer that would make a difference.</p>
+            <div class="field-controls" aria-label="Explore knowledge stages">
+              <button class="field-choice" data-stage="question" aria-pressed="true">Question</button>
+              <button class="field-choice" data-stage="evidence" aria-pressed="false">Evidence</button>
+              <button class="field-choice" data-stage="context" aria-pressed="false">Context</button>
+              <button class="field-choice" data-stage="insight" aria-pressed="false">Insight</button>
+              <button class="field-choice" data-stage="application" aria-pressed="false">Application</button>
+            </div>
+            <div class="field-footnote">Select a point to explore the relationship</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="method-section" id="method">
+      <div class="wrap">
+        <div class="method-top reveal"><div><div class="eyebrow mono">04 / Our method</div><h2 class="h2 serif">A disciplined path from curiosity to <em>contribution.</em></h2></div><p class="body-lg">Good research is not a collection of interesting facts. It is a transparent process that makes its reasoning, limitations and outputs clear.</p></div>
+        <div class="method-rail reveal">
+          <article class="method-step"><span class="mono">01 / FRAME</span><h3>Define</h3><p>Set the question, scope, context and standard of evidence.</p></article>
+          <article class="method-step"><span class="mono">02 / INVESTIGATE</span><h3>Examine</h3><p>Find, assess and preserve relevant sources and observations.</p></article>
+          <article class="method-step"><span class="mono">03 / SYNTHESISE</span><h3>Connect</h3><p>Test interpretations, connect findings and identify uncertainty.</p></article>
+          <article class="method-step"><span class="mono">04 / DEVELOP</span><h3>Create</h3><p>Shape supported insight into useful research and knowledge assets.</p></article>
+          <article class="method-step"><span class="mono">05 / STEWARD</span><h3>Maintain</h3><p>Document provenance, preserve quality and enable responsible reuse.</p></article>
         </div>
       </div>
     </section>
     <section id="work">
       <div class="wrap">
-        <div class="work-head reveal"><div class="eyebrow section-label">04 / Areas of work</div><h2 class="heading">A growing body of work, built to be useful.</h2><p class="body-lg">Our work can take different forms, united by a commitment to clarity, rigour and lasting value.</p></div>
-        <div class="work-grid reveal">
-          <article class="work-card"><div><span class="eyebrow">RESEARCH OUTPUTS</span><h3>Reports & research briefs</h3><p>Focused investigations that bring together relevant evidence, explain important findings and make limitations visible.</p></div><span class="tag">Evidence · Context · Insight</span></article>
-          <article class="work-card"><div><span class="eyebrow">KNOWLEDGE ASSETS</span><h3>Libraries & knowledge collections</h3><p>Organised resources designed to preserve context, connect related ideas and support continued discovery.</p></div><span class="tag">Structure · Retrieval · Continuity</span></article>
-          <article class="work-card"><div><span class="eyebrow">ORIGINAL THINKING</span><h3>Frameworks & methodologies</h3><p>Clearly documented approaches and conceptual tools developed to make complex work more consistent and repeatable.</p></div><span class="tag">Models · Methods · Application</span></article>
-          <article class="work-card"><div><span class="eyebrow">PUBLIC KNOWLEDGE</span><h3>Publishing & learning</h3><p>Editorial work and educational resources that translate specialist understanding into accessible, considered material.</p></div><span class="tag">Publishing · Education · Dialogue</span></article>
+        <div class="outputs-head reveal"><div class="eyebrow mono">05 / Forms of work</div><h2 class="h2 serif">Knowledge made tangible. <em>Value made durable.</em></h2><p class="body-lg">Research and intellectual work can take different forms, united by a commitment to clarity, rigour and lasting usefulness.</p></div>
+        <div class="output-list reveal">
+          <article class="output-row"><span class="output-no">01 / 04</span><h3>Research & briefings</h3><p>Focused investigations that bring together relevant evidence, explain important findings and make limitations visible.</p><span class="output-arrow">↗</span></article>
+          <article class="output-row"><span class="output-no">02 / 04</span><h3>Knowledge collections</h3><p>Organised resources designed to preserve context, connect related ideas and support continued discovery.</p><span class="output-arrow">↗</span></article>
+          <article class="output-row"><span class="output-no">03 / 04</span><h3>Frameworks & methods</h3><p>Documented approaches and conceptual tools developed to make complex work more consistent and repeatable.</p><span class="output-arrow">↗</span></article>
+          <article class="output-row"><span class="output-no">04 / 04</span><h3>Publishing & learning</h3><p>Editorial and educational resources that translate specialist understanding into accessible, considered material.</p><span class="output-arrow">↗</span></article>
         </div>
       </div>
     </section>
-    <section>
-      <div class="wrap boundary-grid reveal">
-        <div><div class="eyebrow section-label">05 / Our standard</div><h2 class="heading">Intellectual honesty is part of the product.</h2><p class="body-lg">Trustworthy knowledge depends on being clear about where it came from, what it can support and where its limits lie.</p></div>
-        <div class="boundary-list">
-          <div class="boundary-row"><span class="check">＋</span><p><strong>Source transparency.</strong> Important claims should be traceable to relevant evidence wherever practicable.</p></div>
-          <div class="boundary-row"><span class="check">＋</span><p><strong>Clear uncertainty.</strong> Facts, interpretations, hypotheses and open questions should not be presented as interchangeable.</p></div>
-          <div class="boundary-row"><span class="check">＋</span><p><strong>Respect for rights.</strong> Third-party data, confidential information and intellectual property must be handled responsibly.</p></div>
-          <div class="boundary-row"><span class="check">＋</span><p><strong>Useful, not inflated.</strong> We do not claim certainty, originality or commercial value that the work has not earned.</p></div>
+    <section class="integrity">
+      <div class="wrap integrity-layout reveal">
+        <div><div class="eyebrow mono">06 / The WESTLORN standard</div><h2 class="h2 serif">Intellectual honesty is part of the <em>work.</em></h2><p class="integrity-intro">Trustworthy knowledge depends on being clear about where it came from, what it can support and where its limits lie.</p></div>
+        <div class="integrity-list">
+          <article class="integrity-item"><span class="mono">01</span><div><h3>Evidence before assertion.</h3><p>Important claims should be traceable to relevant evidence wherever practicable. Confidence follows the strength of the source.</p></div></article>
+          <article class="integrity-item"><span class="mono">02</span><div><h3>Uncertainty made visible.</h3><p>Facts, interpretations, hypotheses and open questions should never be presented as interchangeable.</p></div></article>
+          <article class="integrity-item"><span class="mono">03</span><div><h3>Respect for knowledge and rights.</h3><p>Sources, authorship, third-party data, confidential information and intellectual property must be handled responsibly.</p></div></article>
+          <article class="integrity-item"><span class="mono">04</span><div><h3>Utility without exaggeration.</h3><p>We do not claim certainty, originality, credentials or commercial value that the work has not earned.</p></div></article>
         </div>
       </div>
     </section>
-    <section class="cta" id="contact">
-      <div class="wrap cta-inner reveal">
-        <div><div class="eyebrow section-label">06 / Make an enquiry</div><h2>Have a question worth investigating?</h2></div>
-        <div><p>We welcome thoughtful enquiries about research commissions, knowledge systems, publishing and intellectual property development.</p><a class="btn btn-gold" href="mailto:hello@westlorn.com?subject=WESTLORN%20enquiry">Contact WESTLORN <span class="arrow">↗</span></a></div>
+    <section class="closing" id="contact">
+      <div class="wrap closing-layout reveal">
+        <div><div class="eyebrow mono">07 / Begin with a question</div><h2>Some questions deserve a deeper investigation.</h2></div>
+        <div class="closing-copy"><p>WESTLORN's research, publishing and knowledge capabilities are being developed. A direct enquiry channel will be added once its contact details are confirmed.</p><span class="mono muted">WESTLORN / UNDERSTAND MORE. SEE FURTHER.</span></div>
       </div>
     </section>
   </main>
   <footer>
     <div class="wrap">
-      <div class="footer-top">
-        <div><a class="brand" href="#home"><span class="brand-mark"><span>W</span></span><span><span class="brand-name">WESTLORN</span><span class="brand-sub">RESEARCH · KNOWLEDGE · IP</span></span></a><p class="footer-note" style="margin-top:28px">Understand more.<br>See further.</p></div>
-        <div class="footer-links"><div class="footer-col"><strong>Explore</strong><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#method">Our method</a><a href="#work">Areas of work</a></div><div class="footer-col"><strong>Connect</strong><a href="#contact">Enquiries</a><a href="mailto:hello@westlorn.com">Email WESTLORN ↗</a></div></div>
+      <div class="footer-main">
+        <div><a class="brand" href="#home"><span class="brand-symbol"><span>W</span></span><span><span class="brand-word">WESTLORN</span><span class="brand-descriptor">RESEARCH · KNOWLEDGE · IP</span></span></a><p class="footer-claim">Understand more.<br>See further.</p></div>
+        <div class="footer-nav">
+          <div class="footer-col"><strong>Explore</strong><a href="#about">Perspective</a><a href="#capabilities">Capabilities</a><a href="#method">Our method</a><a href="#work">Knowledge assets</a></div>
+          <div class="footer-col"><strong>Principles</strong><a href="#contact">Enquiries</a><a href="#work">Research outputs</a><a href="#home">Back to top ↑</a></div>
+        </div>
       </div>
       <div class="footer-bottom"><span>© <span id="year"></span> WESTLORN. All rights reserved.</span><span>RESEARCH WITH PURPOSE. KNOWLEDGE THAT ENDURES.</span></div>
     </div>
   </footer>
   <script>
-    const menuButton=document.querySelector('.menu-toggle');
-    const menu=document.querySelector('.nav-links');
-    menuButton.addEventListener('click',()=>{const open=menu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation':'Open navigation');menuButton.textContent=open?'×':'☰';});
-    menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');menuButton.textContent='☰';}));
-    document.getElementById('year').textContent=new Date().getFullYear();
-    if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));}
+    const menuButton=document.querySelector(".menu-toggle");
+    const menu=document.querySelector(".nav-links");
+    menuButton.addEventListener("click",()=>{const open=menu.classList.toggle("is-open");menuButton.setAttribute("aria-expanded",String(open));menuButton.setAttribute("aria-label",open?"Close navigation":"Open navigation");menuButton.textContent=open?"×":"☰";});
+    menu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{menu.classList.remove("is-open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open navigation");menuButton.textContent="☰";}));
+    document.getElementById("year").textContent=new Date().getFullYear();
+    const stages={
+      question:{kicker:"START WITH A QUESTION / 01",heading:"Begin with what matters.",description:"A useful investigation starts by defining the real question: its context, boundaries, assumptions and the kind of answer that would make a difference."},
+      evidence:{kicker:"ESTABLISH THE EVIDENCE / 02",heading:"Separate signal from noise.",description:"Sources are located, assessed and compared. Provenance, reliability, relevance and limitations shape what can reasonably be said."},
+      context:{kicker:"UNDERSTAND THE SETTING / 03",heading:"Place every finding in context.",description:"Evidence gains meaning through its relationships: the surrounding systems, history, incentives, disciplines and perspectives that influence it."},
+      insight:{kicker:"SYNTHESISE THE FINDINGS / 04",heading:"Make the connections visible.",description:"Patterns and competing explanations are tested. What is established is distinguished from what is inferred, uncertain or still unknown."},
+      application:{kicker:"DEVELOP WHAT IS USEFUL / 05",heading:"Turn understanding into contribution.",description:"Supported insight can become research, a framework, a knowledge resource, a publication or intellectual property with a clear purpose."}
+    };
+    function selectStage(key){
+      const stage=stages[key];if(!stage)return;
+      document.getElementById("field-kicker").textContent=stage.kicker;
+      document.getElementById("field-heading").textContent=stage.heading;
+      document.getElementById("field-description").textContent=stage.description;
+      document.querySelectorAll(".field-choice").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.stage===key)));
+      document.querySelectorAll(".diagram-node").forEach(node=>node.style.filter=node.dataset.node===key?"drop-shadow(0 0 9px rgba(209,189,145,.85))":"none");
+    }
+    document.querySelectorAll(".field-choice").forEach(button=>button.addEventListener("click",()=>selectStage(button.dataset.stage)));
+    document.querySelectorAll(".diagram-node").forEach(node=>{
+      node.addEventListener("click",()=>selectStage(node.dataset.node));
+      node.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();selectStage(node.dataset.node);}});
+    });
+    if("IntersectionObserver" in window){
+      const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}}),{threshold:.12});
+      document.querySelectorAll(".reveal").forEach(element=>observer.observe(element));
+    }else{document.querySelectorAll(".reveal").forEach(element=>element.classList.add("is-visible"));}
   </script>
 </body>
 </html>
