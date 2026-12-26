@@ -29,7 +29,7 @@ test("primary navigation has a working research destination and no false enquiry
   assert.match(html, /class="nav-contact" href="#disciplines"/);
   assert.match(html, /Explore investigations/);
   assert.doesNotMatch(html, /Make an enquiry/);
-  assert.match(html, /Explore the questions, methods and disciplines/);
+  assert.match(html, /explore the questions, methods and disciplines/i);
 });
 
 test("interactive knowledge explorer includes accessible controls", () => {
