@@ -55,15 +55,15 @@ test("social sharing metadata points to an existing artwork asset", () => {
 
 
 test("reading progress work is frame-synchronised and covers page lifecycle changes", () => {
-  assert.match(html, /window\\.requestAnimationFrame/);
-  assert.match(html, /window\\.addEventListener\\("scroll", updateReadingProgress, \\{ passive: true \\}\\)/);
-  assert.match(html, /window\\.addEventListener\\("pageshow", updateReadingProgress\\)/);
+  assert.match(html, /window\.requestAnimationFrame/);
+  assert.match(html, /window\.addEventListener\("scroll", updateReadingProgress, \{ passive: true \}\)/);
+  assert.match(html, /window\.addEventListener\("pageshow", updateReadingProgress\)/);
 });
 
 test("mobile navigation supports Escape, focus restoration and desktop breakpoint changes", () => {
-  assert.match(html, /event\\.key === "Escape"/);
-  assert.match(html, /menuButton\\.focus\\(\\)/);
-  assert.match(html, /window\\.matchMedia\\("\\(min-width: 701px\\)"\\)/);
+  assert.match(html, /event\.key === "Escape"/);
+  assert.match(html, /menuButton\.focus\(\)/);
+  assert.match(html, /window\.matchMedia\("\(min-width: 701px\)"\)/);
 });
 
 test("interactive diagram exposes and updates selected state accessibly", () => {
@@ -71,7 +71,7 @@ test("interactive diagram exposes and updates selected state accessibly", () => 
   for (const [stage, selected] of [["question", "true"], ["evidence", "false"], ["context", "false"], ["insight", "false"], ["application", "false"]]) {
     assert.match(html, new RegExp(`data-node=["']${stage}["'][^>]*aria-pressed=["']${selected}["']`));
   }
-  assert.match(html, /n\\.setAttribute\\("aria-pressed",String\\(selected\\)\\)/);
+  assert.match(html, /n\.setAttribute\("aria-pressed",String\(selected\)\)/);
 });
 
 test("social metadata identifies WESTLORN and provides a standards-based card type", () => {
@@ -82,6 +82,6 @@ test("social metadata identifies WESTLORN and provides a standards-based card ty
 });
 
 test("footer does not imply an unconfigured enquiry channel", () => {
-  assert.match(html, /href="#contact">Current focus<\\/a>/);
-  assert.doesNotMatch(html, /href="#contact">Enquiries<\\/a>/);
+  assert.match(html, /href="#contact">Current focus<\/a>/);
+  assert.doesNotMatch(html, /href="#contact">Enquiries<\/a>/);
 });
