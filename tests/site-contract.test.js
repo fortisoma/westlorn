@@ -43,8 +43,9 @@ test("interactive knowledge explorer includes accessible controls", () => {
 test("accessibility preferences and contrast tokens are present", () => {
   assert.match(html, /prefers-reduced-motion:reduce/);
   assert.match(html, /--muted:#666167/);
-  assert.match(html, /--rust:#a34a32/);
+  assert.match(html, /--rust:#9e442e/);
   assert.match(html, /--rust-on-dark:#e58a68/);
+  assert.match(html, /--rust-on-sage:#71321f/);
 });
 
 test("social sharing metadata points to an existing artwork asset", () => {
