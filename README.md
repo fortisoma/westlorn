@@ -2,18 +2,21 @@
 
 Corporate website for WESTLORN — an independent research, knowledge and intellectual-property company.
 
-**Brand line:** Understand more. See further.
+**Brand line:** Beneath the visible.  
+**Hero line:** Look closer. See further.
 
 ## Experience
 
 The site is a responsive editorial experience built with semantic HTML, CSS and vanilla JavaScript. It includes:
 
-- An original forest, charcoal, ivory and muted-gold visual identity.
-- A bespoke cartographic hero illustration and social-sharing artwork.
-- Six research and knowledge capabilities.
-- An interactive knowledge-field explorer connecting questions, evidence, context, insight and application.
-- A five-stage research method and clear integrity principles.
-- Responsive navigation, keyboard-accessible explorer controls and reduced-motion support.
+- A bespoke aubergine, warm-parchment, burnt-terracotta and muted-sage identity.
+- Instrument Serif, DM Sans and DM Mono typography.
+- An original geological and field-survey-inspired hero composition and social-sharing artwork.
+- Six research disciplines covering systems, provenance, structures, models, methods and applied research.
+- An interactive five-stage knowledge explorer.
+- A five-stage research method and explicit evidence-integrity principles.
+- Responsive navigation, keyboard-operable explorer controls, visible focus states and reduced-motion support.
+- Reading progress and active-section navigation cues.
 
 There are no runtime dependencies or build step.
 
@@ -42,14 +45,14 @@ The site can be hosted on GitHub Pages or another static hosting provider. Produ
 ## Pre-launch checklist
 
 - [ ] Confirm the production domain and configure DNS.
-- [ ] Configure and verify the public enquiry channel before adding a live contact link.
+- [ ] Confirm a public enquiry email or form endpoint before publishing a direct contact action.
 - [ ] Add the confirmed canonical URL and validate social-sharing metadata on the production domain.
 - [ ] Add a privacy notice if analytics, tracking, cookies or enquiry-form processing are introduced.
-- [ ] Test navigation, keyboard access, mobile layouts, contrast and all links on the production domain.
+- [ ] Test navigation, keyboard access, mobile layouts, contrast, performance and all links on the production domain.
 - [ ] Confirm that public service descriptions accurately reflect services actually available.
 
 ## Content and claims
 
 The website describes WESTLORN's intended research, knowledge, publishing and intellectual-property capabilities without presenting proposed services, credentials, publications or client results as established facts. Add case studies, named research programmes, credentials and commercial offers only when they are substantiated and approved.
 
-The enquiry section deliberately does not publish an unverified email address or pretend that a contact form is operational.
+The primary navigation currently directs visitors to the research disciplines rather than displaying a non-functional enquiry link. A direct contact channel can be added once the public contact details are confirmed.
