@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import vm from "node:vm";
 
 const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
@@ -33,6 +33,7 @@ test("interactive knowledge explorer includes accessible controls", () => {
   assert.match(html, /aria-live=["']polite["']/);
 });
 
-test("social sharing image exists in the repository", () => {
+test("social sharing metadata points to an existing artwork asset", () => {
   assert.match(html, /og:image["']\s+content=["']og-image\.svg["']/);
+  assert.equal(existsSync(new URL("../og-image.svg", import.meta.url)), true);
 });
