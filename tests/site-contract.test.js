@@ -52,3 +52,36 @@ test("social sharing metadata points to an existing artwork asset", () => {
   assert.match(html, /og:image["']\s+content=["']og-image\.svg["']/);
   assert.equal(existsSync(new URL("../og-image.svg", import.meta.url)), true);
 });
+
+
+test("reading progress work is frame-synchronised and covers page lifecycle changes", () => {
+  assert.match(html, /window\\.requestAnimationFrame/);
+  assert.match(html, /window\\.addEventListener\\("scroll", updateReadingProgress, \\{ passive: true \\}\\)/);
+  assert.match(html, /window\\.addEventListener\\("pageshow", updateReadingProgress\\)/);
+});
+
+test("mobile navigation supports Escape, focus restoration and desktop breakpoint changes", () => {
+  assert.match(html, /event\\.key === "Escape"/);
+  assert.match(html, /menuButton\\.focus\\(\\)/);
+  assert.match(html, /window\\.matchMedia\\("\\(min-width: 701px\\)"\\)/);
+});
+
+test("interactive diagram exposes and updates selected state accessibly", () => {
+  assert.match(html, /role="group" aria-label="Interactive cross-section/);
+  for (const [stage, selected] of [["question", "true"], ["evidence", "false"], ["context", "false"], ["insight", "false"], ["application", "false"]]) {
+    assert.match(html, new RegExp(`data-node=["']${stage}["'][^>]*aria-pressed=["']${selected}["']`));
+  }
+  assert.match(html, /n\\.setAttribute\\("aria-pressed",String\\(selected\\)\\)/);
+});
+
+test("social metadata identifies WESTLORN and provides a standards-based card type", () => {
+  assert.match(html, /property="og:site_name" content="WESTLORN"/);
+  assert.match(html, /property="og:locale" content="en_GB"/);
+  assert.match(html, /name="twitter:card" content="summary"/);
+  assert.match(html, /name="twitter:title"/);
+});
+
+test("footer does not imply an unconfigured enquiry channel", () => {
+  assert.match(html, /href="#contact">Current focus<\\/a>/);
+  assert.doesNotMatch(html, /href="#contact">Enquiries<\\/a>/);
+});
