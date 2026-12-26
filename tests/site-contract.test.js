@@ -6,7 +6,7 @@ import vm from "node:vm";
 const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
 
 test("homepage exposes the WESTLORN identity and core sections", () => {
-  assert.match(html, /<title>WESTLORN — Beneath the visible\\.<\/title>/);
+  assert.match(html, /<title>WESTLORN — Beneath the visible\.<\/title>/);
   for (const id of ["home", "perspective", "disciplines", "method", "outputs", "contact"]) {
     assert.match(html, new RegExp(`id=["']${id}["']`), `missing #${id} section`);
   }
